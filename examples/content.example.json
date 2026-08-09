@@ -1,0 +1,39 @@
+{
+  "_说明": "内容包模板。overrides 里没写的字段自动回退到通用值；Windows 路径用正斜杠或双反斜杠。",
+
+  "files": ["D:/videos/demo.mp4"],
+  "cover": "D:/videos/cover.jpg",
+
+  "title": "通用标题，各平台未覆盖时使用",
+  "description": "通用正文内容。",
+  "tags": ["摄影", "旅行", "vlog"],
+
+  "publish_at": null,
+  "location": null,
+
+  "overrides": {
+    "douyin": {
+      "title": "抖音标题｜前3秒必须抓住人",
+      "description": "开头就是钩子，口语化表达，引导完播。",
+      "tags": ["摄影技巧", "旅行vlog", "风景"]
+    },
+    "xiaohongshu": {
+      "title": "小红书标题 ✨ 20字内",
+      "description": "📍 开头点明价值\n\n🌿 分点讲清楚\n\n💬 结尾引导评论区互动",
+      "tags": ["摄影", "旅行", "日常分享", "vlog日常", "出片攻略"]
+    },
+    "kuaishou": {
+      "title": "快手标题，接地气一点",
+      "description": "老铁们，今天这条视频给大家分享…"
+    },
+    "shipinhao": {
+      "title": "视频号短标题6到16字",
+      "description": "视频号偏稳重的完整描述。"
+    },
+    "bilibili": {
+      "title": "B站标题可以写到80字，信息量给足，方便搜索命中",
+      "description": "B站简介写详细些，可以带时间轴：\n00:00 开场\n01:20 正题",
+      "tags": ["摄影", "旅行", "风景", "vlog", "教程"]
+    }
+  }
+}

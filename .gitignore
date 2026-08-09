@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 运行数据（含登录态，严禁提交）
+data/
+*.json.receipt
+
+# 浏览器内核 / 运行时 / 打包产物（大文件）
+.ms-playwright/
+.runtime/
+.pyinstaller-build/
+dist/
+build/
+pub-tmp/
+release/
+
+# 工作记录（本地私有）
+.workbuddy/
+
+# 安装日志
+install*.log
+*.msi.log
+
+# 临时与诊断
+diag_*.py
+verify_*.py
+_check.txt
+_del.txt
+_ps.txt
+_st.txt
+_tt.txt
+_zh.txt
+
+# 编辑器
+.idea/
+.vscode/
+*.swp

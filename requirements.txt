@@ -1,0 +1,13 @@
+playwright>=1.40          # 浏览器仅用于扫码登录导出 cookies（不参与发布）
+Pillow>=10.0
+numpy>=1.24
+opencv-python-headless>=4.8
+httpx>=0.27               # HTTP 客户端（HTTP Cookie 路线）
+fastapi>=0.110            # Web 面板
+uvicorn[standard]>=0.27    # ASGI server
+jinja2>=3.1                # Web 模板
+python-multipart>=0.0.9    # Web 表单文件上传
+websockets>=12            # WebSocket
+
+# 可选：YouTube OAuth 用
+# pip install google-auth-oauthlib google-api-python-client
