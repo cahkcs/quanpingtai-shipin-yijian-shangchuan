@@ -5,6 +5,7 @@
 [![Python](https://img.shields.io/badge/Python-3.10%2B-blue.svg)](https://www.python.org/)
 [![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey.svg)]()
+[![Release](https://img.shields.io/badge/Release-v1.0.0-blue.svg)](https://github.com/cahkcs/quanpingtai-shipin-yijian-shangchuan/releases/tag/v1.0.0)
 
 ---
 
@@ -21,7 +22,9 @@
 
 ## 🖥️ 桌面应用（推荐）
 
-开箱即用的 Windows 桌面版：
+开箱即用的 Windows 桌面版，**免安装解压即用**：
+
+[⬇️ 下载 v1.0.0（Windows 64 位，75MB）](https://github.com/cahkcs/quanpingtai-shipin-yijian-shangchuan/releases/download/v1.0.0/pub-v1.0.0-win64.zip)
 
 ![主界面：发布 Tab + 10 平台卡片](docs/screenshots/main.png)
 
